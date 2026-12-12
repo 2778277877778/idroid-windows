@@ -1,0 +1,27 @@
+iDroidWin Windows launcher tests
+command: C:\deepseekharnessWORKPLACE\idroid-win\windows\tests\artifacts\run-20261212-070538-23916\tests-build\bin\iDroidWin.Tests\release\iDroidWin.Tests.dll
+working directory: C:\deepseekharnessWORKPLACE\idroid-win
+date: 2026-12-12T07:05:46.6370695+08:00
+utc: 2026-12-11T23:05:46.6370695Z
+host: MYSE1F (Microsoft Windows NT 10.0.26300.0)
+runtime: .NET 10.0.14 (C:\deepseekharnessWORKPLACE\idroid-win\windows\tests\artifacts\run-20261212-070538-23916\tests-build\bin\iDroidWin.Tests\release\iDroidWin.Tests.exe)
+------------------------------------------------------------------------------
+[PASS] IDFB_Decode_2x2_RgbaToBgra_SequenceDimensions (267 ms): 2x2 seq=42 pixels=[00 00 FF FF 00 FF 00 FF FF 00 00 FF FF FF FF FF]
+[PASS] IDPW_PowerDecode_OnOff (216 ms): IDPW decoded: on/60Hz, off/0Hz
+[PASS] IDSR_SensorRateDecode_OnOff (216 ms): IDSR decoded: sensor 1/10000us, sensor 3/0us
+[PASS] IDTC_Touch_Exact20Bytes (317 ms): 20 bytes [49 44 54 43 03 00 00 00 02 00 00 00 00 00 00 3E 00 00 60 3F]
+[PASS] IDKY_Key_Exact20Bytes_DownUp (309 ms): down=[49 44 4B 59 0C 00 00 00 E9 00 00 00 01 00 00 00 00 00 00 00] up=[49 44 4B 59 0C 00 00 00 E9 00 00 00 00 00 00 00 00 00 00 00]
+[PASS] IDCR_Wheel_Exact20Bytes (313 ms): 20 bytes [49 44 43 52 00 00 C0 BF 00 00 00 00 00 00 00 00 00 00 00 00]
+[PASS] IDTM_TimeNow_NonZeroAndMonotonic (345 ms): ns1=1163579478635800, ns2=1163579505204800 (+26569000)
+[PASS] IDFB_Malformed_ZeroDimensions_Disconnects (268 ms): IDFB with 0x0 dimensions rejected: implausible frame size 0x0
+[PASS] IDFB_Oversized_16384x16384_NoHugeAllocation (312 ms): rejected without allocating the payload (1,568 bytes allocated); implausible frame size 16384x16384
+[PASS] Header_UnknownMagic_Disconnects (266 ms): unknown header magic rejected: unknown panel header 0xDEADBEEF
+[PASS] Config_RoundTrip_IDROIDWIN_DATA_NoRealLocalAppDataWrites (84 ms): round-tripped 13 fields in C:\deepseekharnessWORKPLACE\idroid-win\windows\tests\artifacts\run-20261212-070538-23916\temp\config-fcd9c089bdaf4f43a5f26639e61c991f\config.json; real config untouched
+[PASS] KeyMap_Escape_And_Home (16 ms): Escape -> 0x0C/0x40 (Home), Home -> 0x07/0x4A
+[PASS] KeyMap_VolumeUp_VolumeDown (0 ms): VolumeUp -> 0x0C/0xE9, VolumeDown -> 0x0C/0xEA
+[PASS] KeyMap_Letters (0 ms): A/M/Z -> 0x07/0x04,0x10,0x1D
+[PASS] KeyMap_Arrows (0 ms): Left/Right/Up/Down -> 0x07/0x50,0x4F,0x52,0x51
+[PASS] Firmware_Status_Missing_Short_Full (15 ms): missing=(false,0), short=(true,1000), full=(true,51588); no download attempted
+------------------------------------------------------------------------------
+SUMMARY: 16/16 passed, 0 failed
+finished: 2026-12-12T07:05:49.5976055+08:00

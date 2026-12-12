@@ -1,0 +1,68 @@
+iDroid Windows panel-link UI verification
+===========================================
+Started:     2026-12-12 00:57:58 +08:00
+Host:        MYSE1F (Microsoft Windows NT 10.0.26300.0, PowerShell 5.1.26100.10068)
+Repo:        C:\deepseekharnessWORKPLACE\idroid-win
+Launcher:    C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\bin\Release\net10.0-windows\win-x64\iDroidWin.exe
+Version:     0.1.0
+Python:      C:\Users\szwht\AppData\Local\Programs\Python\Python314\python.exe
+Screen:      2560x1600 at (0,0), session 6, interactive True
+Data dir:    C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel\.tmp\run-20261212-005758\data  (IDROIDWIN_DATA; the user's real profile is untouched)
+Server:      tests/mock-panel/server.py on 127.0.0.1:62645
+Window:      hwnd=5049536 title='iDroid for Windows'
+
+Checks:
+[PASS] launcher executable found - C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\bin\Release\net10.0-windows\win-x64\iDroidWin.exe
+[PASS] scratch data dir under tests/mock-panel/.tmp - C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel\.tmp\run-20261212-005758\data
+[PASS] mock server listening - 127.0.0.1:62645; status record: {"t": "2026-12-12T00:57:58.675+08:00", "event": "listening", "host": "127.0.0.1", "port": 62645, "width": 600, "height": 1300, "fps": 10.0, "pillow": true}
+[PASS] launcher process started - pid 18056
+[PASS] launcher window found - hwnd=5049536 title='iDroid for Windows' size=1180x760
+[PASS] window visible on the desktop - screen 2560x1600 at (0,0), session 6, interactive True
+[PASS] remote mode started (Start button) - remote mode: expecting a panel link at 127.0.0.1:62645
+[PASS] launcher connected to the mock panel - status record: {"t": "2026-12-12T00:58:01.548+08:00", "event": "client_connected", "peer": "127.0.0.1:62650"}
+[PASS] launcher logged the panel link - panel link ready on 127.0.0.1:62645
+[PASS] server streams IDFB frames - status record: {"t": "2026-12-12T00:58:01.570+08:00", "event": "frames", "count": 1, "fps": 10.0}
+[PASS] window screenshot captured - PrintWindow 1180x760; C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel\screenshot.png
+[PASS] screenshot size matches the measured region - analysis 1008x597; expected 1008x597 (window 1180x760; crop '161,126,1008,597')
+[PASS] screenshot is not mostly black - dark_fraction=0.7845 distinct=2557 mean_luma=16.05
+[PASS] screenshot has many distinct colours - distinct_colors=2557 (sampled=False)
+[PASS] white card is rendered by the mock UI - near_white_fraction=0.0366 max_white_row=242 rows>=100=104
+[PASS] coloured UI elements are rendered - saturated_fraction=0.0067
+[PASS] frames animate (screenshot differs 0.9 s later) - changed_fraction=0.0088; {"file":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\.tmp\\run-20261212-005758\\screenshot-b.png","compared_with":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\screenshot.png","changed_pixels":7865,"changed_fraction":0.0088,"bbox":[284,138,727,660]}
+[PASS] SendInput mouse click delivered - screen=(1280,773) MoveCursor=True down=True up=True
+[PASS] mock server received IDTC down and up - IDTC down=1 up=1 after click; messages: {"t":"2026-12-12T00:58:05.424+08:00","type":"IDTM","time_ns":1141516613908100} | {"t":"2026-12-12T00:58:05.427+08:00","type":"IDTC","finger":0,"phase":0,"phase_name":"down","x":0.227806,"y":0.453936} | {"t":"2026-12-12T00:58:05.524+08:00","type":"IDTM","time_ns":1141516714331400} | {"t":"2026-12-12T00:58:05.528+08:00","type":"IDTC","finger":0,"phase":2,"phase_name":"up","x":0.227806,"y":0.453936}
+[PASS] touch timestamp IDTM preceded the touch - IDTM=2 first at index 0, touch at index 1
+[PASS] touch coordinates are plausible - down=(0.227806,0.453936) up=(0.227806,0.453936)
+[PASS] F11 entered full screen (window style changed) - focused=True sent=True style 0x16CF0000 -> 0x17010000 zoomed=True
+[PASS] launcher survived F11 - pid=18056 alive, responding=True
+[PASS] F11 restored the window - style back to 0x16CF0000; pid=18056 alive, responding=True
+[PASS] panel link closed on launcher exit - status records: 1 disconnect(s)
+[PASS] rotated launcher window found - hwnd=5115072
+[PASS] second launch started remote mode - Rotation=90 restart
+[PASS] launcher reconnected after restart - client connections=2
+[PASS] rotated screenshot captured - PrintWindow 1180x760
+[PASS] rotated frames still render the mock UI - distinct=4639 near_white=0.1071 saturated=0.0217 dark=0.3912
+[PASS] rotation changed the rendered picture - changed_fraction=0.456 (rotated vs 0 deg)
+[PASS] rotated launcher survived - pid=28676 alive, responding=True
+
+Overall:     PASS (32 checks, 0 failed)
+
+Screenshot analysis (surface crop):
+  {"file":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\screenshot.png","width":1008,"height":597,"crop":[161,126,1169,723],"pixels":601776,"distinct_colors":2557,"distinct_colors_sampled":false,"mean_luma":16.05,"dark_fraction":0.7845,"near_white_fraction":0.0366,"max_white_row":242,"white_rows_ge_100":104,"saturated_fraction":0.0067,"nonempty":true,"diff":{"file":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\.tmp\\run-20261212-005758\\screenshot-b.png","compared_with":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\screenshot.png","changed_pixels":7865,"changed_fraction":0.0088,"bbox":[284,138,727,660]}}
+  diff: {"file":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\.tmp\\run-20261212-005758\\screenshot-b.png","compared_with":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\screenshot.png","changed_pixels":7865,"changed_fraction":0.0088,"bbox":[284,138,727,660]}
+Rotated screenshot analysis:
+  {"file":"C:\\deepseekharnessWORKPLACE\\idroid-win\\tests\\mock-panel\\screenshot-rotated.png","width":1008,"height":597,"crop":[161,126,1169,723],"pixels":601776,"distinct_colors":4639,"distinct_colors_sampled":false,"mean_luma":45.91,"dark_fraction":0.3912,"near_white_fraction":0.1071,"max_white_row":187,"white_rows_ge_100":409,"saturated_fraction":0.0217,"nonempty":true}
+
+Input messages seen by the mock server after the click (4):
+  {"t":"2026-12-12T00:58:05.424+08:00","type":"IDTM","time_ns":1141516613908100}
+  {"t":"2026-12-12T00:58:05.427+08:00","type":"IDTC","finger":0,"phase":0,"phase_name":"down","x":0.227806,"y":0.453936}
+  {"t":"2026-12-12T00:58:05.524+08:00","type":"IDTM","time_ns":1141516714331400}
+  {"t":"2026-12-12T00:58:05.528+08:00","type":"IDTC","finger":0,"phase":2,"phase_name":"up","x":0.227806,"y":0.453936}
+
+Artifacts in C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel:
+  screenshot.png, screenshot-rotated.png, server.log, server.events.jsonl,
+  launcher.log, input.jsonl, VERIFY_RESULT.txt
+
+What this does not verify: iOS rendering (there is no iOS or ikernel here),
+audio, GPU/Metal, the runtime boot (WSL/QEMU), or real device touches.
+

@@ -1,0 +1,9 @@
+{"t": "2026-12-12T00:57:58.675+08:00", "event": "listening", "host": "127.0.0.1", "port": 62645, "width": 600, "height": 1300, "fps": 10.0, "pillow": true}
+{"t": "2026-12-12T00:58:01.548+08:00", "event": "client_connected", "peer": "127.0.0.1:62650"}
+{"t": "2026-12-12T00:58:01.570+08:00", "event": "frames", "count": 1, "fps": 10.0}
+{"t": "2026-12-12T00:58:04.570+08:00", "event": "frames", "count": 31, "fps": 10.0}
+{"t": "2026-12-12T00:58:07.683+08:00", "event": "frames", "count": 62, "fps": 10.0}
+{"t": "2026-12-12T00:58:07.687+08:00", "event": "client_disconnected"}
+{"t": "2026-12-12T00:58:11.088+08:00", "event": "client_connected", "peer": "127.0.0.1:62678"}
+{"t": "2026-12-12T00:58:11.105+08:00", "event": "frames", "count": 63, "fps": 10.0}
+{"t": "2026-12-12T00:58:14.107+08:00", "event": "client_disconnected"}

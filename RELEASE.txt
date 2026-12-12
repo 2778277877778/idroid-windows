@@ -1,0 +1,238 @@
+iDroid for Windows 0.1.0 -- release evidence
+========================================================================
+generated_utc : 2026-12-11T23:51:06.1165123Z
+host_os       : Microsoft Windows 10.0.26300 
+host_arch     : AMD64
+dotnet_sdk    : 10.0.403
+repo_root     : C:\deepseekharnessWORKPLACE\idroid-win
+version       : 0.1.0
+
+PACKAGES
+  dist/iDroid-Windows-0.1.0-x64.zip
+    bytes  : 50842683
+    sha256 : 17b177f44811bcc75201af982de8ce21a9625327d2090da2f40e82dc6fca7b00
+    mode   : self-contained
+    launcher_sha256 : a16d7e72b2ffd8d67c57f86bd1034f96c64aa836d2af6b5f30266c556913d09c
+    fwprep_sha256   : 2ddffed07136f99129d26d6a6c4f3014dfb6ddb786b0ddac3b843834edabb0f9
+
+  dist/iDroid-Windows-0.1.0-arm64.zip
+    bytes  : 48958962
+    sha256 : b26e641617e96f6378cd926a7910e6c8d18a26eeb044f60de1e819a6d11454af
+    mode   : self-contained
+    launcher_sha256 : daabb531855bdf8c55d616a159f6cfc58708350c3b51b9819b890a8921c3d8b1
+    fwprep_sha256   : 2ddffed07136f99129d26d6a6c4f3014dfb6ddb786b0ddac3b843834edabb0f9
+
+PACKAGE CONTENTS
+  [iDroid-Windows-0.1.0-x64.zip]
+    docs/images/windows-ios-boot-logo.png                 24957 bytes
+    docs/images/windows-launcher-ios-boot.png             16781 bytes
+    docs/KNOWN_ISSUES_WINDOWS.md                          19316 bytes
+    docs/USER_GUIDE.md                                    18210 bytes
+    docs/WINDOWS_ARCHITECTURE.md                          12433 bytes
+    docs/WINDOWS_DEPLOY.md                                17060 bytes
+    fwprep.exe                                         18166963 bytes
+    idroid.ico                                            34643 bytes
+    iDroidWin.exe                                     107121737 bytes
+    LICENSE                                               35823 bytes
+    PACKAGE-MANIFEST.txt                                   5168 bytes
+    README-WINDOWS.txt                                     4659 bytes
+    runtime/image/oci.py                                  46254 bytes
+    runtime/image/rootfs_to_cpio.py                        6740 bytes
+    runtime/pkg-check/runtime/image/oci.py                46254 bytes
+    runtime/pkg-check/runtime/image/rootfs_to_cpio.py         6740 bytes
+    runtime/pkg-check/runtime/qemu/boot-test.ps1          10465 bytes
+    runtime/pkg-check/runtime/qemu/expect_serial.py         7488 bytes
+    runtime/pkg-check/runtime/qemu/fetch_alpine.py         6863 bytes
+    runtime/pkg-check/runtime/qemu/fetch_qemu_msys2.py        26743 bytes
+    runtime/pkg-check/runtime/qemu/install-rootfs.ps1        10782 bytes
+    runtime/pkg-check/runtime/qemu/provision.ps1          12854 bytes
+    runtime/pkg-check/runtime/qemu/qemu-common.ps1         7783 bytes
+    runtime/pkg-check/runtime/qemu/start.ps1               8456 bytes
+    runtime/pkg-check/runtime/qemu/start-idroid.ps1         4544 bytes
+    runtime/pkg-check/runtime/vm/idroid-init.sh            1411 bytes
+    runtime/pkg-check/runtime/vm/idroid-run.sh              793 bytes
+    runtime/pkg-check/runtime/wsl/extract-oci.py          78596 bytes
+    runtime/pkg-check/runtime/wsl/probe.sh                24743 bytes
+    runtime/pkg-check/runtime/wsl/run.sh                  21522 bytes
+    runtime/pkg-check/runtime/wsl/setup.ps1               27232 bytes
+    runtime/qemu/boot-test.ps1                            10465 bytes
+    runtime/qemu/expect_serial.py                          7488 bytes
+    runtime/qemu/fetch_alpine.py                           6863 bytes
+    runtime/qemu/fetch_qemu_msys2.py                      26743 bytes
+    runtime/qemu/install-rootfs.ps1                       10782 bytes
+    runtime/qemu/provision.ps1                            12854 bytes
+    runtime/qemu/qemu-common.ps1                           7783 bytes
+    runtime/qemu/start.ps1                                 8456 bytes
+    runtime/qemu/start-idroid.ps1                          4712 bytes
+    runtime/README-PACKAGED.txt                            1926 bytes
+    runtime/vm/cmd-processes.sh                             367 bytes
+    runtime/vm/guest_shell.py                              1070 bytes
+    runtime/vm/idroid-init.sh                              1449 bytes
+    runtime/vm/idroid-run.sh                                793 bytes
+    runtime/wsl/extract-oci.py                            78596 bytes
+    runtime/wsl/probe.sh                                  24743 bytes
+    runtime/wsl/run.sh                                    21522 bytes
+    runtime/wsl/setup.ps1                                 27232 bytes
+    TRADEMARKS.md                                          2669 bytes
+
+  [iDroid-Windows-0.1.0-arm64.zip]
+    docs/images/windows-ios-boot-logo.png                 24957 bytes
+    docs/images/windows-launcher-ios-boot.png             16781 bytes
+    docs/KNOWN_ISSUES_WINDOWS.md                          19316 bytes
+    docs/USER_GUIDE.md                                    18210 bytes
+    docs/WINDOWS_ARCHITECTURE.md                          12433 bytes
+    docs/WINDOWS_DEPLOY.md                                17060 bytes
+    fwprep.exe                                         18166963 bytes
+    idroid.ico                                            34643 bytes
+    iDroidWin.exe                                     120065115 bytes
+    LICENSE                                               35823 bytes
+    PACKAGE-MANIFEST.txt                                   5170 bytes
+    README-WINDOWS.txt                                     5149 bytes
+    runtime/image/oci.py                                  46254 bytes
+    runtime/image/rootfs_to_cpio.py                        6740 bytes
+    runtime/pkg-check/runtime/image/oci.py                46254 bytes
+    runtime/pkg-check/runtime/image/rootfs_to_cpio.py         6740 bytes
+    runtime/pkg-check/runtime/qemu/boot-test.ps1          10465 bytes
+    runtime/pkg-check/runtime/qemu/expect_serial.py         7488 bytes
+    runtime/pkg-check/runtime/qemu/fetch_alpine.py         6863 bytes
+    runtime/pkg-check/runtime/qemu/fetch_qemu_msys2.py        26743 bytes
+    runtime/pkg-check/runtime/qemu/install-rootfs.ps1        10782 bytes
+    runtime/pkg-check/runtime/qemu/provision.ps1          12854 bytes
+    runtime/pkg-check/runtime/qemu/qemu-common.ps1         7783 bytes
+    runtime/pkg-check/runtime/qemu/start.ps1               8456 bytes
+    runtime/pkg-check/runtime/qemu/start-idroid.ps1         4544 bytes
+    runtime/pkg-check/runtime/vm/idroid-init.sh            1411 bytes
+    runtime/pkg-check/runtime/vm/idroid-run.sh              793 bytes
+    runtime/pkg-check/runtime/wsl/extract-oci.py          78596 bytes
+    runtime/pkg-check/runtime/wsl/probe.sh                24743 bytes
+    runtime/pkg-check/runtime/wsl/run.sh                  21522 bytes
+    runtime/pkg-check/runtime/wsl/setup.ps1               27232 bytes
+    runtime/qemu/boot-test.ps1                            10465 bytes
+    runtime/qemu/expect_serial.py                          7488 bytes
+    runtime/qemu/fetch_alpine.py                           6863 bytes
+    runtime/qemu/fetch_qemu_msys2.py                      26743 bytes
+    runtime/qemu/install-rootfs.ps1                       10782 bytes
+    runtime/qemu/provision.ps1                            12854 bytes
+    runtime/qemu/qemu-common.ps1                           7783 bytes
+    runtime/qemu/start.ps1                                 8456 bytes
+    runtime/qemu/start-idroid.ps1                          4712 bytes
+    runtime/README-PACKAGED.txt                            1926 bytes
+    runtime/vm/cmd-processes.sh                             367 bytes
+    runtime/vm/guest_shell.py                              1070 bytes
+    runtime/vm/idroid-init.sh                              1449 bytes
+    runtime/vm/idroid-run.sh                                793 bytes
+    runtime/wsl/extract-oci.py                            78596 bytes
+    runtime/wsl/probe.sh                                  24743 bytes
+    runtime/wsl/run.sh                                    21522 bytes
+    runtime/wsl/setup.ps1                                 27232 bytes
+    TRADEMARKS.md                                          2669 bytes
+
+PUBLISH COMMANDS
+  [win-x64] mode=self-contained
+    dotnet restore C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\iDroidWin.csproj -r win-x64 --nologo -p:SelfContained=true -p:RuntimeIdentifier=win-x64 -p:BaseIntermediateOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-x64/ -p:BaseOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-x64/bin/ -p:DefaultExcludesInProjectFolder=obj\**
+    dotnet publish C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\iDroidWin.csproj -c Release -r win-x64 --no-restore --nologo -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -p:Version=0.1.0 -p:PublishDir=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/stage/win-x64/ -p:SelfContained=true -p:RuntimeIdentifier=win-x64 -p:BaseIntermediateOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-x64/ -p:BaseOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-x64/bin/ -p:DefaultExcludesInProjectFolder=obj\**
+
+  [win-arm64] mode=self-contained
+    dotnet restore C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\iDroidWin.csproj -r win-arm64 --nologo -p:SelfContained=true -p:RuntimeIdentifier=win-arm64 -p:BaseIntermediateOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-arm64/ -p:BaseOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-arm64/bin/ -p:DefaultExcludesInProjectFolder=obj\**
+    dotnet publish C:\deepseekharnessWORKPLACE\idroid-win\windows\iDroidWin\iDroidWin.csproj -c Release -r win-arm64 --no-restore --nologo -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -p:Version=0.1.0 -p:PublishDir=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/stage/win-arm64/ -p:SelfContained=true -p:RuntimeIdentifier=win-arm64 -p:BaseIntermediateOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-arm64/ -p:BaseOutputPath=C:/deepseekharnessWORKPLACE/idroid-win/windows/package/obj/win-arm64/bin/ -p:DefaultExcludesInProjectFolder=obj\**
+
+EXTERNAL PAYLOAD PROVENANCE
+  fwprep primary : build/fwprep.exe (snapshotted to windows/package/obj/payload/fwprep.exe)
+                   bytes=18166963 sha256=2ddffed07136f99129d26d6a6c4f3014dfb6ddb786b0ddac3b843834edabb0f9
+  fwprep tools   : no differing out/bin/fwprep.exe was present; not duplicated
+  Both architecture zips use the same snapshotted fwprep bytes.
+
+RUNTIME SCRIPT SNAPSHOT
+  runtime/ files seen at snapshot : 42341
+  portable scripts included       : 37 file(s)
+  excluded (vendor/cache/log/bin) : 42305
+    runtime/image/oci.py
+    runtime/image/rootfs_to_cpio.py
+    runtime/pkg-check/runtime/image/oci.py
+    runtime/pkg-check/runtime/image/rootfs_to_cpio.py
+    runtime/pkg-check/runtime/qemu/boot-test.ps1
+    runtime/pkg-check/runtime/qemu/expect_serial.py
+    runtime/pkg-check/runtime/qemu/fetch_alpine.py
+    runtime/pkg-check/runtime/qemu/fetch_qemu_msys2.py
+    runtime/pkg-check/runtime/qemu/install-rootfs.ps1
+    runtime/pkg-check/runtime/qemu/provision.ps1
+    runtime/pkg-check/runtime/qemu/qemu-common.ps1
+    runtime/pkg-check/runtime/qemu/start.ps1
+    runtime/pkg-check/runtime/qemu/start-idroid.ps1
+    runtime/pkg-check/runtime/vm/idroid-init.sh
+    runtime/pkg-check/runtime/vm/idroid-run.sh
+    runtime/pkg-check/runtime/wsl/extract-oci.py
+    runtime/pkg-check/runtime/wsl/probe.sh
+    runtime/pkg-check/runtime/wsl/run.sh
+    runtime/pkg-check/runtime/wsl/setup.ps1
+    runtime/qemu/boot-test.ps1
+    runtime/qemu/expect_serial.py
+    runtime/qemu/fetch_alpine.py
+    runtime/qemu/fetch_qemu_msys2.py
+    runtime/qemu/install-rootfs.ps1
+    runtime/qemu/provision.ps1
+    runtime/qemu/qemu-common.ps1
+    runtime/qemu/start.ps1
+    runtime/qemu/start-idroid.ps1
+    runtime/vm/cmd-processes.sh
+    runtime/vm/guest_shell.py
+    runtime/vm/idroid-init.sh
+    runtime/vm/idroid-run.sh
+    runtime/wsl/extract-oci.py
+    runtime/wsl/probe.sh
+    runtime/wsl/run.sh
+    runtime/wsl/setup.ps1
+    runtime/README-PACKAGED.txt
+
+VERIFICATION (from the extracted zip, not the build tree)
+  [iDroid-Windows-0.1.0-x64.zip]
+    launcher_pe_machine : 0x8664 (x64)
+    selftest command    : iDroidWin.exe --selftest
+    selftest expected   : exit 0 and selftest-result.txt ending in PASS
+    selftest            : PASS (exit 0) from the extracted x64 zip
+    fwprep command      : fwprep.exe (no arguments)
+    fwprep expected     : usage text, exit 2
+    fwprep              : usage printed, exit 2 (as expected) from the extracted x64 zip
+    selftest-result.txt:
+      start
+      mock panel listening on 127.0.0.1:54450
+      panel link connected to 127.0.0.1:54450
+      frame: 2x2 seq=7 firstB=0 firstG=0 firstR=255
+      power: on=True hz=60
+      time: 1166283994989400 ns
+      touch: magic=0x43544449 finger=0 phase=1 x=0.250 y=0.750
+      PASS
+      
+    fwprep output (first lines):
+      usage: fwprep install -firmware DIR -root DIR -ikernel PATH [-device MODEL]
+             fwprep ls IMAGE [PATH]
+             fwprep extract IMAGE DEST [PATH]
+             fwprep decrypt IMAGE.aea OUT
+    entries             : 50
+
+  [iDroid-Windows-0.1.0-arm64.zip]
+    launcher_pe_machine : 0xAA64 (arm64)
+    selftest            : not run (non-x64 host cannot execute this package)
+    fwprep              : not run (non-x64 host cannot execute this package)
+    entries             : 50
+
+BLOCKERS / LIMITATIONS (read before calling this a full release)
+- Launcher + panel protocol: tested. iOS boot is NOT tested and cannot be tested
+  from this package alone: the Linux/ARM64 runtime layer is a separate deliverable.
+- runtime/ scripts were present and the portable scripts are bundled (see package
+  contents). QEMU/MSYS2 vendor payloads, OCI caches, images and logs are excluded;
+  this is a development snapshot, not a verified runtime distribution.
+- fwprep.exe is x64 only. No native arm64 fwprep exists in this release; the
+  arm64 package relies on Windows 11 ARM64 x64 emulation for that tool.
+- Self-contained runtime packs (Microsoft.NETCore.App.Runtime /
+  Microsoft.WindowsDesktop.App.Runtime) restore from nuget.org. Restore timings and
+  results are captured in windows/package/obj/logs/.
+- No iOS firmware is downloaded or bundled; firmware preparation is user-driven.
+- The icon is not embedded in the exe (csproj ownership is separate); idroid.ico is
+  shipped as an asset, see README-WINDOWS.txt.
+
+REPRODUCE
+  pwsh -File windows/package/publish.ps1
+  (optionally -Rid win-x64 or -SkipPublish; see windows/package/README.md)
+
+Source: https://github.com/tiann/iDroid (windows-port branch), GPL-3.0-or-later.

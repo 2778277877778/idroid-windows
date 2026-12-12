@@ -1,0 +1,6 @@
+# Build state produced by publish.ps1. Safe to delete; never commit.
+obj/
+stage/
+
+# Release zips are generated artifacts (RELEASE.txt/SHA256SUMS.txt are the evidence).
+../dist/*.zip

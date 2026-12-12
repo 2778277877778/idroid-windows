@@ -1,0 +1,14 @@
+﻿00:57:59.130 iDroid for Windows 0.1.0; OS=Microsoft Windows NT 10.0.26300.0; arch=X64
+00:57:59.163 data dir: C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel\.tmp\run-20261212-005758\data
+00:57:59.530 remote mode: expecting a panel link at 127.0.0.1:62645
+00:57:59.535 runtime mode: remote
+00:58:01.545 panel link connected to 127.0.0.1:62645
+00:58:01.547 panel link ready on 127.0.0.1:62645
+00:58:01.553 panel power on refresh 60 Hz
+00:58:08.820 iDroid for Windows 0.1.0; OS=Microsoft Windows NT 10.0.26300.0; arch=X64
+00:58:08.855 data dir: C:\deepseekharnessWORKPLACE\idroid-win\tests\mock-panel\.tmp\run-20261212-005758\data
+00:58:09.073 remote mode: expecting a panel link at 127.0.0.1:62645
+00:58:09.081 runtime mode: remote
+00:58:11.086 panel link connected to 127.0.0.1:62645
+00:58:11.088 panel link ready on 127.0.0.1:62645
+00:58:11.093 panel power on refresh 60 Hz

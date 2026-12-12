@@ -1,0 +1,15 @@
+runtime/vm/*
+!runtime/vm/*.sh
+!runtime/vm/*.py
+runtime/qemu/vendor/
+runtime/qemu/logs/
+runtime/qemu/*.zip
+runtime/wsl/out/
+dist/*.zip
+windows/**/bin/
+windows/**/obj/
+windows/package/stage/
+out/
+tools/bin/
+tools/qemu*
+*.part

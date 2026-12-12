@@ -1,0 +1,14 @@
+﻿iDroidWin shipped launcher --selftest
+command: "C:\deepseekharnessWORKPLACE\idroid-win\windows\tests\artifacts\run-20261212-070538-23916\launcher-build\bin\iDroidWin\release_win-x64\iDroidWin.exe" --selftest
+date: 2026-12-12T07:05:46.3088987+08:00
+exit code: 0
+result file: C:\deepseekharnessWORKPLACE\idroid-win\windows\tests\artifacts\run-20261212-070538-23916\launcher-build\bin\iDroidWin\release_win-x64\selftest-result.txt
+----- selftest-result.txt -----
+start
+mock panel listening on 127.0.0.1:52518
+panel link connected to 127.0.0.1:52518
+frame: 2x2 seq=7 firstB=0 firstG=0 firstR=255
+power: on=True hz=60
+time: 1163577384761900 ns
+touch: magic=0x43544449 finger=0 phase=1 x=0.250 y=0.750
+PASS

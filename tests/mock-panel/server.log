@@ -1,0 +1,13 @@
+listening on 127.0.0.1:62645
+client connected from 127.0.0.1:62650
+streaming: 1 frames sent (10.0 FPS)
+streaming: 31 frames sent (10.0 FPS)
+input IDTM time_ns=1141516613908100
+input IDTC finger=0 phase=0(down) x=0.2278 y=0.4539
+input IDTM time_ns=1141516714331400
+input IDTC finger=0 phase=2(up) x=0.2278 y=0.4539
+streaming: 62 frames sent (10.0 FPS)
+client disconnected
+client connected from 127.0.0.1:62678
+streaming: 63 frames sent (10.0 FPS)
+client disconnected
