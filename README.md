@@ -1,7 +1,9 @@
-# iDroid for Windows — 移植工作区
+# iDroid for Windows
+
+仓库：<https://github.com/2778277877778/idroid-windows>（源码快照 + Windows 启动器 + 文档 + 运行时脚本）
 
 上游：<https://github.com/tiann/iDroid>，commit `45d4d35`（`windows-port` 分支；fwprep 的 Windows 改动已提交 `e53fcd5`）。
-本工作区不包含 Apple 固件；固件由 `src/docker/fetch-firmware.py` 从 Apple CDN 下载，许可责任在使用者。
+本仓库不包含 Apple 固件、iOS rootfs、`disk0.img`、QEMU/MSYS2 二进制或构建产物；固件由 `src/docker/fetch-firmware.py` 从 Apple CDN 下载，许可责任在使用者。
 
 ## 现状（2026-12-12）
 
@@ -28,6 +30,10 @@
 ![Windows 启动器显示真实 iOS 启动画面（Apple logo）](docs/images/windows-launcher-ios-boot.png)
 
 ## 快速开始
+
+发布包（GitHub Releases）：
+- [iDroid-Windows-0.1.0-x64.zip](https://github.com/2778277877778/idroid-windows/releases/download/v0.1.0-windows/iDroid-Windows-0.1.0-x64.zip)
+- [iDroid-Windows-0.1.0-arm64.zip](https://github.com/2778277877778/idroid-windows/releases/download/v0.1.0-windows/iDroid-Windows-0.1.0-arm64.zip)
 
 1. 运行启动器（需要 .NET 10 Desktop Runtime；发布包为 self-contained）：
    ```
