@@ -1,6 +1,6 @@
 iDroid for Windows 0.1.0 -- release evidence
 ========================================================================
-generated_utc : 2026-12-11T23:51:06.1165123Z
+generated_utc : 2026-12-12T00:07:41.9756014Z
 host_os       : Microsoft Windows 10.0.26300 
 host_arch     : AMD64
 dotnet_sdk    : 10.0.403
@@ -9,15 +9,15 @@ version       : 0.1.0
 
 PACKAGES
   dist/iDroid-Windows-0.1.0-x64.zip
-    bytes  : 50842683
-    sha256 : 17b177f44811bcc75201af982de8ce21a9625327d2090da2f40e82dc6fca7b00
+    bytes  : 50842769
+    sha256 : 76635b0808c10bc27de19a2b126448c212334a59ec5f3b90fc718b91f0a6c23a
     mode   : self-contained
     launcher_sha256 : a16d7e72b2ffd8d67c57f86bd1034f96c64aa836d2af6b5f30266c556913d09c
     fwprep_sha256   : 2ddffed07136f99129d26d6a6c4f3014dfb6ddb786b0ddac3b843834edabb0f9
 
   dist/iDroid-Windows-0.1.0-arm64.zip
-    bytes  : 48958962
-    sha256 : b26e641617e96f6378cd926a7910e6c8d18a26eeb044f60de1e819a6d11454af
+    bytes  : 48959051
+    sha256 : 2fde1bbf77f37165fd4d6025ec7441b8326bfe26d61a410db68aa3081c69cef6
     mode   : self-contained
     launcher_sha256 : daabb531855bdf8c55d616a159f6cfc58708350c3b51b9819b890a8921c3d8b1
     fwprep_sha256   : 2ddffed07136f99129d26d6a6c4f3014dfb6ddb786b0ddac3b843834edabb0f9
@@ -26,7 +26,7 @@ PACKAGE CONTENTS
   [iDroid-Windows-0.1.0-x64.zip]
     docs/images/windows-ios-boot-logo.png                 24957 bytes
     docs/images/windows-launcher-ios-boot.png             16781 bytes
-    docs/KNOWN_ISSUES_WINDOWS.md                          19316 bytes
+    docs/KNOWN_ISSUES_WINDOWS.md                          19480 bytes
     docs/USER_GUIDE.md                                    18210 bytes
     docs/WINDOWS_ARCHITECTURE.md                          12433 bytes
     docs/WINDOWS_DEPLOY.md                                17060 bytes
@@ -78,7 +78,7 @@ PACKAGE CONTENTS
   [iDroid-Windows-0.1.0-arm64.zip]
     docs/images/windows-ios-boot-logo.png                 24957 bytes
     docs/images/windows-launcher-ios-boot.png             16781 bytes
-    docs/KNOWN_ISSUES_WINDOWS.md                          19316 bytes
+    docs/KNOWN_ISSUES_WINDOWS.md                          19480 bytes
     docs/USER_GUIDE.md                                    18210 bytes
     docs/WINDOWS_ARCHITECTURE.md                          12433 bytes
     docs/WINDOWS_DEPLOY.md                                17060 bytes
@@ -143,9 +143,9 @@ EXTERNAL PAYLOAD PROVENANCE
   Both architecture zips use the same snapshotted fwprep bytes.
 
 RUNTIME SCRIPT SNAPSHOT
-  runtime/ files seen at snapshot : 42341
+  runtime/ files seen at snapshot : 42426
   portable scripts included       : 37 file(s)
-  excluded (vendor/cache/log/bin) : 42305
+  excluded (vendor/cache/log/bin) : 42390
     runtime/image/oci.py
     runtime/image/rootfs_to_cpio.py
     runtime/pkg-check/runtime/image/oci.py
@@ -195,11 +195,11 @@ VERIFICATION (from the extracted zip, not the build tree)
     fwprep              : usage printed, exit 2 (as expected) from the extracted x64 zip
     selftest-result.txt:
       start
-      mock panel listening on 127.0.0.1:54450
-      panel link connected to 127.0.0.1:54450
+      mock panel listening on 127.0.0.1:51305
+      panel link connected to 127.0.0.1:51305
       frame: 2x2 seq=7 firstB=0 firstG=0 firstR=255
       power: on=True hz=60
-      time: 1166283994989400 ns
+      time: 1167280717665200 ns
       touch: magic=0x43544449 finger=0 phase=1 x=0.250 y=0.750
       PASS
       
